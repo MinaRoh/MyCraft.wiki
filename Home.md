@@ -8,7 +8,7 @@
 
 ## [ReadMe](https://github.com/MinaRoh/MyCraft/blob/main/README.md)
 
-: 프로젝트에 대한 전체 소개입니다. 
+: 프로젝트에 대한 전체 소개입니다. (소개, 출처, 유튜브 링크)
 
 ***
 
