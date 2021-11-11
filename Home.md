@@ -3,7 +3,7 @@
 
 ## [Schedule](https://github.com/MinaRoh/MyCraft/wiki/Shedule-outline)
 
-: 프로젝트 진행을 위한 회의과, 진행상황에 대한 간략한 정리 기록입니다.
+: 프로젝트 진행을 위한 회의와, 진행상황에 대한 간략한 정리 기록입니다.
 ***
 
 ## [ReadMe](https://github.com/MinaRoh/MyCraft/blob/main/README.md)
