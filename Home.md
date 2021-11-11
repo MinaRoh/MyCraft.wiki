@@ -17,6 +17,6 @@
 
 ***
 
-###  [텍스처 정보 정리](https://github.com/MinaRoh/MyCraft/wiki/Texture-%EC%A0%95%EB%B3%B4-%EC%A0%95%EB%A6%AC)
+### [텍스처 정보 정리](https://github.com/MinaRoh/MyCraft/wiki/Texture-%EC%A0%95%EB%B3%B4-%EC%A0%95%EB%A6%AC)
 : 사용한와 출처 사이트, 파일 이미지 이름 정리 등 텍스처에 대한 정리 기록입니다.
 
