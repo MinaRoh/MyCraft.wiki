@@ -8,8 +8,15 @@
 
 ## [ReadMe](https://github.com/MinaRoh/MyCraft/blob/main/README.md)
 
-: 프로젝트에 대한 간략한 소개와 전체적인 구성입니다.
+: 프로젝트에 대한 전체 소개입니다. 
 
 ***
 
+## [Texture Code](https://github.com/MinaRoh/MyCraft/tree/main/src)
+: 프로젝트에 쓰인 하늘 이미지와 블록들의 텍스처 코드입니다. 
+
+***
+
+###  [텍스처 정보 정리](https://github.com/MinaRoh/MyCraft/wiki/Texture-%EC%A0%95%EB%B3%B4-%EC%A0%95%EB%A6%AC)
+: 사용한와 출처 사이트, 파일 이미지 이름 정리 등 텍스처에 대한 정리 기록입니다.
 
