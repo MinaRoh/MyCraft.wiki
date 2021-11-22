@@ -20,3 +20,7 @@
 ### [텍스처 정보 정리](https://github.com/MinaRoh/MyCraft/wiki/Texture-%EC%A0%95%EB%B3%B4-%EC%A0%95%EB%A6%AC)
 : 사용한 텍스처와 출처 사이트, 파일 이미지 이름 정리 등 텍스처에 대한 정리 기록입니다.
 
+
+***
+### [Technical note](https://github.com/MinaRoh/MyCraft/wiki/Technical-note)
+: 프로젝트를 개발하며 사용된 기술들의 정리 pdf 입니다.
